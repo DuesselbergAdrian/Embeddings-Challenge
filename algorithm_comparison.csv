@@ -1,0 +1,5 @@
+Method,Accuracy,Time (seconds),Speed (req/sec)
+Rule-Based Matching (Only),0.187,74.24547982215881,13.468833421176795
+TF-IDF Matching (Only),0.235,1.183812141418457,844.7286229061554
+Embedding-Based Matching (Only),0.186,235.24614095687866,4.2508667556986754
+Hybrid Approach (Rule + Embedding + TF-IDF),0.2,216.9756941795349,4.608811156389515
